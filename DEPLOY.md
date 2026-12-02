@@ -17,7 +17,7 @@ https://github.com/apps/claude/installations/select_target
 
 Notes
 - SerpApi alone is enough for real flight and hotel prices. The free plan has 250 searches a month; one full RouteHound search uses up to ~45, but cached results are reused for 2–6 hours.
-- Duffel **test** tokens (`duffel_test_…`) return a simulated airline ("Duffel Airways"), not real fares. Real fares need a **live** token, which Duffel enables after account verification; it charges per confirmed order. Leave `DUFFEL_TOKEN` empty until then so test offers don't mix with real ones.
+- Duffel **test** tokens (`duffel_test_…`) return a simulated airline ("Duffel Airways"), not real fares. Real fares need a **live** token, which Duffel enables after account verification; it charges per confirmed order. Leave `DUFFEL_TOKEN` empty until then so test offers don't mix with real ones. If a test token is set anyway, RouteHound ignores it (flights use your other sources, or labeled sample prices) and `/api/status` shows `"duffelTestTokenIgnored": true`.
 - LiteAPI sandbox keys are for testing; switch to the production key once your account is approved.
 
 ## 3. Create the Cloudflare Pages site

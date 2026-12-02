@@ -247,6 +247,9 @@ export function normEnv(env = {}) {
     const c = CANON.find((n) => squash(n) === squash(k));
     if (c && !out[c] && typeof env[k] === 'string') out[c] = env[k].trim();
   }
+  // Duffel test tokens return a simulated airline, not real fares (DEPLOY.md). Never let them reach results or
+  // price-alert emails as live prices: treat the key as unset and say so on /api/status.
+  if (typeof out.DUFFEL_TOKEN === 'string' && /^duffel_test_/i.test(out.DUFFEL_TOKEN.trim())) { delete out.DUFFEL_TOKEN; out.DUFFEL_TEST_IGNORED = true; }
   return out;
 }
 export const okCode = (s) => /^[A-Z]{3}$/.test(s || '');

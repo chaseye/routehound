@@ -118,6 +118,8 @@ async function search() {
   const legs = trip.legs.filter(valid);
   const out = $('#plan-out');
   if (!legs.length) { out.replaceChildren(el('p', {class: 'muted', text: 'Add at least one leg with airport codes and a date.'})); return; }
+  const issues = window.RHChecks ? window.RHChecks.tripIssues(trip.legs, window.RHChecks.today()) : {block: [], warn: []};
+  if (issues.block.length) { out.replaceChildren(tripIssuesCard(issues)); out.scrollIntoView({behavior: 'smooth', block: 'start'}); return; }
   const btn = $('#go'); btn.disabled = true; limitNote = null;
   const bar = el('div', {class: 'progress'}, el('div', {class: 'progress-fill'})), msg = el('p', {class: 'muted small', text: 'Checking prices…'});
   out.replaceChildren(el('div', {class: 'card'}, el('h3', {text: 'Sniffing out prices'}), msg, bar));
@@ -146,6 +148,7 @@ async function search() {
   btn.disabled = false;
   renderResults();
   renderExplore(); renderEntry();
+  addResultNotes(issues);
 }
 
 /* ---------- Results ---------- */
@@ -451,6 +454,25 @@ function trackCard() {
   return el('section', {class: 'card track'},
     el('div', {}, el('h3', {text: 'Watch this trip’s price'}), el('p', {class: 'muted small', text: 'We check every day and email you when it drops. Sign in with your email to start.'})),
     el('div', {class: 'track-actions'}, el('label', {class: 'field', for: 'track-target'}, el('span', {class: 'lbl', text: 'Alert me under ($)'}), target), btn, msg));
+}
+
+/* ---------- Trip checks and result notes ---------- */
+/* Shown instead of results when the trip can't be priced (no live lookups are spent). */
+function tripIssuesCard(issues) {
+  return el('div', {class: 'banner warn-b', role: 'alert', 'data-check': 'block'},
+    el('strong', {text: 'Check your route first. '}),
+    el('span', {text: 'Nothing was searched, so no price checks were used.'}),
+    el('ul', {class: 'reasons'}, [...issues.block, ...issues.warn].map((t) => el('li', {text: t}))));
+}
+/* Added to the top of the results: legs that were left out, and the affiliate disclosure next to the booking links. */
+function addResultNotes(issues) {
+  const out = $('#plan-out'), first = out.querySelector('.banner');
+  if (!first) return;
+  const notes = [];
+  if (issues?.warn?.length) notes.push(el('p', {class: 'small warn', 'data-check': 'warn'}, issues.warn.join(' ')));
+  if (window.RH_BACKEND) notes.push(el('p', {class: 'muted small', 'data-disclosure': 'results'},
+    'Some booking links are affiliate links: we may earn a commission at no extra cost to you. It never changes which options we show or their order.'));
+  first.after(...notes);
 }
 
 /* ---------- Tabs & boot ---------- */
