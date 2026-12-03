@@ -1,0 +1,106 @@
+{
+  "week": "2026-12-07",
+  "theme": "Look one airport over",
+  "app": "RouteHound",
+  "url": "https://routehound.pages.dev",
+  "posts": [
+    {
+      "id": "fb-next-door",
+      "channel": "facebook",
+      "when": "2026-12-07T18:30:00-06:00",
+      "auto": true,
+      "skip": false,
+      "text": "Booking a spring trip or a visit home? Before you lock it in, look one airport over.\n\nMost cities have a second airport that's easy to forget: Midway next to O'Hare, Gimpo next to Incheon, Haneda and Narita for Tokyo, Gatwick or Stansted for Heathrow, Orly for Paris CDG, Shenzhen or Macau for Hong Kong.\n\nSometimes the other one is cheaper, sometimes it isn't. The only way to know is to check both on the same day for the same trip.\n\nRouteHound does that for you: turn on Deep search with \"Try nearby airports\" and legs with a second airport show it right next to yours, tagged \"Nearby airport\", so you can compare at a glance. Free to use.\n\nhttps://routehound.pages.dev/?utm_source=facebook&utm_medium=social&utm_campaign=2026-12-07-look-one-airport-over&utm_content=fb-next-door\n\n#TravelTips #BudgetTravel",
+      "image": "ads/next-door-portrait.jpg",
+      "publicImage": "/m/2026-12-07/next-door-portrait.jpg"
+    },
+    {
+      "id": "fb-nearby-howto",
+      "channel": "facebook",
+      "when": "2026-12-09T12:10:00-06:00",
+      "auto": true,
+      "skip": false,
+      "text": "30-second how-to for your next multi-city search:\n\n1. Type your route (as many cities as you like) and your dates.\n2. Under Search depth, pick Deep.\n3. Make sure \"Try nearby airports\" is ticked.\n4. Hit \"Sniff out prices\".\n\nIn the \"Every leg, compared\" table you'll see your airports and the nearby ones side by side, each nearby row tagged so it's easy to spot. Deep search also tries a couple of nearby dates, so you see both kinds of wiggle room at once.\n\nWorth it for any city with two airports. Free to use: https://routehound.pages.dev/?utm_source=facebook&utm_medium=social&utm_campaign=2026-12-07-look-one-airport-over&utm_content=fb-nearby-howto\n\nPrices can change; the booking site's price is final. Some links may earn us a commission, which never changes what we show.\n\n#TravelHacks #MultiCityTrip",
+      "image": "ads/nearby-toggle-portrait.jpg",
+      "publicImage": "/m/2026-12-07/nearby-toggle-portrait.jpg"
+    },
+    {
+      "id": "fb-same-hotel",
+      "channel": "facebook",
+      "when": "2026-12-11T18:00:00-06:00",
+      "auto": true,
+      "skip": false,
+      "text": "Same hotel, same room, same dates. Different price depending on where you book it.\n\nIn RouteHound, tap \"Compare booking sites\" on any hotel and you get that one hotel's nightly price on each site (Agoda, Trip.com, Priceline, Hotels.com and others) for your exact dates, with free cancellation noted where it applies. Then book wherever you like.\n\nPairs nicely with checking the airport next door. Free to use: https://routehound.pages.dev/?utm_source=facebook&utm_medium=social&utm_campaign=2026-12-07-look-one-airport-over&utm_content=fb-same-hotel\n\nPrices shown in our images are examples. Some links may earn us a commission, which never changes the order of results.\n\n#HotelTips #BudgetTravel",
+      "image": "ads/same-hotel-portrait.jpg",
+      "publicImage": "/m/2026-12-07/same-hotel-portrait.jpg"
+    },
+    {
+      "id": "ig-nearby-table",
+      "channel": "instagram",
+      "when": "2026-12-08T12:15:00-06:00",
+      "auto": true,
+      "skip": false,
+      "text": "Look one airport over ✈️\n\nO'Hare or Midway? Incheon or Gimpo? Heathrow or Gatwick? Hong Kong, Shenzhen or Macau?\n\nWith Deep search and \"Try nearby airports\" on, RouteHound prices the airport next door (where there is one) and puts it right beside yours, tagged \"Nearby airport\". Sometimes it's cheaper, sometimes it isn't, but now you can see both at once instead of opening ten tabs.\n\nPrices in this image are examples. Free to use, link in bio.\n\n#budgettravel #travelhacks #springbreak #multicitytrip #cheapflights #travelplanning #backpacking #studenttravel",
+      "image": "ads/nearby-table-portrait.jpg",
+      "publicImage": "/m/2026-12-07/nearby-table-portrait.jpg"
+    },
+    {
+      "id": "ig-nearby-toggle",
+      "channel": "instagram",
+      "when": "2026-12-10T19:00:00-06:00",
+      "auto": true,
+      "skip": false,
+      "text": "The one box to tick before you search 👇\n\nSearch depth: Deep\n☑ Try nearby airports\n\nThat's it. RouteHound checks Midway for O'Hare, Haneda for Narita, Orly for CDG and more, plus a couple of nearby dates, and shows them next to your original plan so you can compare.\n\nSave this for when you plan spring break or a trip home. Free to use, link in bio.\n\n#travelhacks #budgettravel #springbreaktrip #flighthacks #travelplanning #visitingfamily",
+      "image": "ads/nearby-toggle-portrait.jpg",
+      "publicImage": "/m/2026-12-07/nearby-toggle-portrait.jpg"
+    },
+    {
+      "id": "ig-same-hotel",
+      "channel": "instagram",
+      "when": "2026-12-12T12:00:00-06:00",
+      "auto": true,
+      "skip": false,
+      "text": "Same room. Same dates. Different price on each booking site.\n\nTap \"Compare booking sites\" on any hotel in RouteHound to see its nightly price on each site side by side for your dates, then book where you want. Prices in this image are examples.\n\nFree to use, link in bio.\n\n#hoteltips #budgettravel #travelhacks #travelplanning #backpacking #digitalnomad",
+      "image": "ads/same-hotel-portrait.jpg",
+      "publicImage": "/m/2026-12-07/same-hotel-portrait.jpg"
+    },
+    {
+      "id": "li-nearby-lesson",
+      "channel": "linkedin",
+      "when": "2026-12-08T12:00:00-06:00",
+      "auto": false,
+      "skip": false,
+      "text": "A lesson from building RouteHound: the honest answer is often \"it depends\", so show both options.\n\nRouteHound plans whole multi-city trips (flights, trains, ferries and hotels) and explains its picks in plain language. One feature I added is \"Try nearby airports\" in Deep search: where a city has a second airport, it also prices that one (Midway for O'Hare, Gimpo for Incheon, Gatwick or Stansted for Heathrow, Shenzhen or Macau for Hong Kong).\n\nMy first instinct was to market it as \"the secret cheaper airport\". Then I looked at the example data: the nearby airport isn't always cheaper. Sometimes it's more expensive, sometimes the savings disappear once you add the ride into town.\n\nSo instead of quietly swapping airports, the per-leg table puts the nearby option right next to yours with a \"Nearby airport\" tag and lets you decide. Same idea for hotels: \"Compare booking sites\" lists one hotel's nightly price on each site rather than just declaring a winner.\n\nWhat I keep relearning: people trust a tool more when it shows its work, including the cases where the clever trick doesn't pay off.\n\nIt's free to use if you're planning spring travel: https://routehound.pages.dev/?utm_source=linkedin&utm_medium=community&utm_campaign=2026-12-07-look-one-airport-over&utm_content=li-nearby-lesson\n\n#BuildInPublic #TravelTech",
+      "image": "ads/next-door-landscape.jpg",
+      "publicImage": null
+    },
+    {
+      "id": "tt-nearby-tour",
+      "channel": "tiktok",
+      "when": "2026-12-10T19:30:00-06:00",
+      "auto": false,
+      "skip": false,
+      "script": [
+        "Use the rendered video nearby-tour (marketing/queue/2026-12-07/video/nearby-tour.mp4): a screen recording of the real app with example prices. Ad nearby-table (story size) is the cover.",
+        "0-2s HOOK, text on screen: \"Your city probably has a second airport.\" Voice: \"Before you book, look one airport over.\"",
+        "2-5s Screen: example trip loaded, Search depth set to Deep, \"Try nearby airports\" ticked, tap \"Sniff out prices\". Voice: \"Pick Deep search and tick Try nearby airports.\"",
+        "5-12s Screen: \"Every leg, compared\" table, zoom on a row tagged \"Nearby airport\" next to the original airport. On-screen text: \"Example prices\". Voice: \"It prices the airport next door where there is one and puts it right beside yours. Sometimes cheaper, sometimes not. Now you see both.\"",
+        "12-15s TAKEAWAY card: \"Check the airport next door before you book.\" Voice: \"RouteHound. Free to use, link in bio.\""
+      ],
+      "text": "Before you book: look one airport over ✈️ Deep search + \"Try nearby airports\" shows the airport next door right beside yours. Prices in the video are examples. Free to use, link in bio. #traveltok #budgettravel #travelhacks #springbreak #cheapflights",
+      "image": "ads/nearby-table-story.jpg",
+      "publicImage": null
+    },
+    {
+      "id": "group-nearby",
+      "channel": "group",
+      "when": "2026-12-13T19:00:00-06:00",
+      "auto": false,
+      "skip": false,
+      "where": "A budget-travel Facebook group whose rules allow sharing tools (e.g. a budget travel / travel hacking group). Read the group rules and message the admin for permission first; skip the group if self-promotion isn't allowed or the admin says no.",
+      "text": "Tip for anyone pricing spring break or a trip home: check the airport next door, not just the main one. Midway vs O'Hare, Gimpo vs Incheon, Gatwick or Stansted vs Heathrow, Orly vs CDG, Shenzhen or Macau vs Hong Kong, Haneda vs Narita. Sometimes the other one is cheaper, sometimes it's not, and the ride into town matters too, so it's worth comparing on the same search.\n\nFull disclosure: I made a free tool called RouteHound that does this for multi-city trips. In Deep search, tick \"Try nearby airports\" and legs with a second airport show it next to yours, tagged so you can compare. It also has \"Compare booking sites\", which lists one hotel's nightly price on each booking site for your dates. Some links may earn me a commission; that never changes what's shown. The booking site's price is final.\n\nHappy to take feedback, especially on airport pairs I'm missing: https://routehound.pages.dev/?utm_source=group&utm_medium=community&utm_campaign=2026-12-07-look-one-airport-over&utm_content=group-nearby",
+      "image": null,
+      "publicImage": null
+    }
+  ]
+}

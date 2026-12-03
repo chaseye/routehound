@@ -148,6 +148,104 @@
             "wait": 500
           }
         ]
+      },
+      {
+        "name": "nearby",
+        "path": "/",
+        "width": 720,
+        "height": 1400,
+        "steps": [
+          {
+            "click": "text=Load example trip"
+          },
+          {
+            "wait": 400
+          },
+          {
+            "click": "label[for=mode-deep]"
+          },
+          {
+            "wait": 300
+          },
+          {
+            "click": "text=Sniff out prices"
+          },
+          {
+            "wait": 6000
+          },
+          {
+            "scroll": ".tag:has-text('Nearby airport')"
+          },
+          {
+            "scrollBy": -330
+          },
+          {
+            "wait": 500
+          }
+        ]
+      },
+      {
+        "name": "nearby-toggle",
+        "path": "/",
+        "steps": [
+          {
+            "click": "text=Load example trip"
+          },
+          {
+            "wait": 400
+          },
+          {
+            "click": "label[for=mode-deep]"
+          },
+          {
+            "wait": 300
+          },
+          {
+            "scroll": "fieldset.modes"
+          },
+          {
+            "scrollBy": -120
+          },
+          {
+            "wait": 500
+          }
+        ]
+      },
+      {
+        "name": "stay-sites",
+        "path": "/",
+        "steps": [
+          {
+            "click": "text=Load example trip"
+          },
+          {
+            "wait": 400
+          },
+          {
+            "click": "text=Sniff out prices"
+          },
+          {
+            "wait": 4500
+          },
+          {
+            "scroll": "article.hotel:has-text('Seoul Pearl Residence')"
+          },
+          {
+            "click": "article.hotel:has-text('Seoul Pearl Residence') >> text=Compare booking sites"
+          },
+          {
+            "wait": 300
+          },
+          {
+            "scroll": "article.hotel:has-text('Seoul Pearl Residence') strong"
+          },
+          {
+            "scrollBy": -210
+          },
+          {
+            "wait": 500
+          }
+        ]
       }
     ]
   }
