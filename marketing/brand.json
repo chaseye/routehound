@@ -148,6 +148,35 @@
             "wait": 500
           }
         ]
+      },
+      {
+        "name": "track",
+        "path": "/",
+        "width": 390,
+        "height": 546,
+        "steps": [
+          {
+            "click": "text=Load example trip"
+          },
+          {
+            "wait": 400
+          },
+          {
+            "click": "text=Sniff out prices"
+          },
+          {
+            "wait": 4500
+          },
+          {
+            "scroll": "section.card.track"
+          },
+          {
+            "scrollBy": -180
+          },
+          {
+            "wait": 500
+          }
+        ]
       }
     ]
   }
