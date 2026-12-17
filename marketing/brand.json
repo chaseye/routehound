@@ -148,6 +148,58 @@
             "wait": 500
           }
         ]
+      },
+      {
+        "name": "dates",
+        "path": "/",
+        "width": 390,
+        "height": 546,
+        "steps": [
+          {
+            "click": "text=Load example trip"
+          },
+          {
+            "wait": 400
+          },
+          {
+            "click": "text=Sniff out prices"
+          },
+          {
+            "wait": 4500
+          },
+          {
+            "scroll": "h4:has-text('Cheapest economy fare by day')"
+          },
+          {
+            "scrollBy": -235
+          },
+          {
+            "wait": 500
+          }
+        ]
+      },
+      {
+        "name": "flex",
+        "path": "/",
+        "width": 390,
+        "height": 546,
+        "steps": [
+          {
+            "click": "text=Load example trip"
+          },
+          {
+            "wait": 500
+          },
+          {
+            "scroll": "#flex"
+          },
+          {
+            "scrollBy": -300
+          },
+          {
+            "wait": 400
+          }
+        ]
       }
     ]
   }
