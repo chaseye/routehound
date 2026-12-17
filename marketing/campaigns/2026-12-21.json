@@ -1,0 +1,197 @@
+{
+  "week": "2026-12-21",
+  "theme": "Move a day, see the fare change",
+  "goal": "Searches run from this week's tracked links (sessions tagged utm_campaign 2026-12-21-move-a-day-see-the-fare-change that click \"Sniff out prices\"), compared by channel, plus how many of those searches use Deep mode with Flexible by set above 0.",
+  "why": "Christmas week is when people sit down with family calendars and sketch the next trip (spring break, a summer visit to relatives abroad), and the dates are usually still a guess. RouteHound already answers \"what if we went a day earlier?\" for every leg, but no earlier week featured it (11-09 whole trip, 11-16 trains/ferries/stays, 11-23 ticket strategies, 11-30 visas/deals/Explore, 12-07 nearby airports, 12-14 price tracking). How it works today (public/assets/app.js legCard, engine.js): every leg card shows \"Cheapest economy fare by day\" for at least three days either side of your date, highlights the lowest, and says how it compares with your date; each day links to book. \"Flexible by (± days)\" on the form (0-5) widens that, and in Deep mode RouteHound also runs live searches on the most promising nearby dates, which feed the \"Cheapest with flexible dates\" smart pick. All prices in the creatives are the app's labeled sample prices. No posts on Dec 24-25. Reddit goes to r/SideProject (last used 11-16, outside the 4-week window; 11-23 r/alphaandbetausers, 11-30 r/IMadeThis, 12-14 r/webdev). No results.md or posted.json yet (no growth PR has been merged), so there is no performance data to build on; per-channel UTM links start that.",
+  "ads": [
+    {
+      "id": "move-a-day",
+      "layout": "statement",
+      "theme": "dark",
+      "badge": "Free to use",
+      "headline": "Move a day, **see the fare change**",
+      "sub": "See the cheapest economy fare for each day around every leg of your trip, before you pick dates.",
+      "cta": "Check your dates",
+      "formats": [
+        "portrait",
+        "landscape",
+        "square"
+      ]
+    },
+    {
+      "id": "fare-by-day",
+      "layout": "phone",
+      "screen": "dates",
+      "theme": "light",
+      "headline": "Every leg, **the fare for each day**",
+      "sub": "The lowest day is highlighted, and each one links to book. Prices shown are examples.",
+      "cta": "Check your dates",
+      "formats": [
+        "portrait",
+        "story"
+      ],
+      "focus": "67%"
+    },
+    {
+      "id": "flex-days",
+      "layout": "phone",
+      "screen": "flex",
+      "theme": "dark",
+      "headline": "Tell it how flexible **you really are**",
+      "sub": "Set Flexible by ± days. Deep search then prices the most promising nearby dates live.",
+      "cta": "Set your dates",
+      "formats": [
+        "portrait"
+      ],
+      "focus": "66%"
+    },
+    {
+      "id": "plan-over-break",
+      "layout": "list",
+      "screen": "dates",
+      "theme": "dark",
+      "headline": "Sketching **next year's trip** this week?",
+      "bullets": [
+        "Fares by the day, every leg",
+        "Live checks on nearby dates",
+        "Plain reasons for each pick"
+      ],
+      "cta": "Plan your trip",
+      "formats": [
+        "portrait"
+      ],
+      "focus": "67%"
+    }
+  ],
+  "posts": [
+    {
+      "id": "fb-move-a-day",
+      "channel": "facebook",
+      "when": "2026-12-21T18:30:00-06:00",
+      "ad": "move-a-day",
+      "text": "If the family is around this week and you're pencilling in next year's trip, here's one thing worth checking before anyone locks in dates: what the same flight costs a day or two either side.\n\nIn RouteHound, put in the whole route (as many cities as you like), run a search, and every leg shows the cheapest economy fare for each day around your date. The lowest day is highlighted, it tells you how it compares with the date you picked, and you can tap any day to go and book it.\n\nSometimes your date is already the cheap one. Sometimes Wednesday beats Friday. Either way you'll know before you book.\n\nFree to use: {link}\n\n#TravelPlanning #BudgetTravel #MultiCityTrip"
+    },
+    {
+      "id": "fb-flex-howto",
+      "channel": "facebook",
+      "when": "2026-12-23T12:10:00-06:00",
+      "ad": "flex-days",
+      "text": "How to let RouteHound shop your dates for you, in about a minute:\n\n1. Add your legs and dates, as many cities as you like.\n2. Set \"Flexible by (± days)\", anywhere from 0 to 5.\n3. Pick Deep under Search depth. On top of the day-by-day fares, it runs live price searches on the most promising nearby dates and airports.\n4. Hit \"Sniff out prices\" and look at the \"Cheapest with flexible dates\" pick. It tells you in plain words which dates it moved.\n\nTip: Quick mode still shows the fare-by-day strip on every leg, so start there if you just want a feel for which days are cheaper.\n\nFree to use: {link}\n\nPrices change; the booking site's price is final. Some links may earn us a commission, which never changes what we show.\n\n#TravelTips #TravelHacks"
+    },
+    {
+      "id": "fb-plan-over-break",
+      "channel": "facebook",
+      "when": "2026-12-27T18:00:00-06:00",
+      "ad": "plan-over-break",
+      "text": "Quiet days between Christmas and New Year are a good time to sketch next year's big trip, whether that's spring break, a summer visit to family abroad, or the multi-country route you keep talking about.\n\nRouteHound plans the whole thing in one search: flights, trains and ferries where they make sense, and stays under the nightly cap you set. Every leg shows the fare for each day around your date, so you can see which dates to nudge before you book anything, and every pick comes with a plain reason.\n\nFree to use: {link}\n\n#TravelPlanning #SpringBreak #SummerTravel"
+    },
+    {
+      "id": "ig-fare-by-day",
+      "channel": "instagram",
+      "when": "2026-12-22T12:15:00-06:00",
+      "ad": "fare-by-day",
+      "text": "Same flight, different day, different fare ✈️\n\nEvery leg you plan in RouteHound shows the cheapest economy fare for each day around your date. The lowest one is highlighted, and you can tap any day to book it.\n\nThe prices in this image are examples. Save this for when you pick your dates. Free to use, link in bio.\n\n#travelhacks #budgettravel #travelplanning #cheapflights #multicitytrip #backpacking"
+    },
+    {
+      "id": "ig-move-a-day",
+      "channel": "instagram",
+      "when": "2026-12-26T11:00:00-06:00",
+      "ad": "move-a-day",
+      "text": "Before you lock in next year's trip dates, look a day either side 👀\n\nRouteHound shows the fare for each day around every leg of a multi-city trip, and in Deep mode it runs live searches on the most promising nearby dates too. Then it tells you in plain words what it changed.\n\nFree to use, link in bio.\n\n#travelplanning #springbreak #summertravel #budgettravel #travelhacks #studenttravel #digitalnomad"
+    },
+    {
+      "id": "ig-flex-days",
+      "channel": "instagram",
+      "when": "2026-12-27T19:00:00-06:00",
+      "ad": "flex-days",
+      "text": "Flexible by two days? Tell the planner 🗓️\n\nSet \"Flexible by (± days)\" when you plan a trip in RouteHound and choose Deep search. It checks live prices on the nearby dates that look most promising and shows the result as its own pick, next to your exact plan.\n\nFree to use, link in bio.\n\n#travelplanning #budgettravel #travelhacks #multicitytrip #backpacking #familytravel"
+    },
+    {
+      "id": "li-flex-cost",
+      "channel": "linkedin",
+      "when": "2026-12-22T12:00:00-06:00",
+      "ad": "move-a-day",
+      "text": "A design choice in RouteHound I keep coming back to: how to answer \"what if we flew a day earlier?\" without paying for a search on every possible day.\n\nRouteHound plans whole multi-city trips (flights, trains, ferries and hotels) and explains its picks in plain language. Flexible dates multiply the work fast: five legs, two days either side, every seat class, and you're into hundreds of live lookups.\n\nSo it works in two rounds:\n\n1. Cheap first. Cached day-by-day fares give each leg a strip of prices around your date. That's enough to show you which days look cheaper, and it costs almost nothing.\n2. Live second, and only where it counts. In Deep mode, RouteHound runs real searches on the most promising nearby dates, not all of them, and feeds those into a \"Cheapest with flexible dates\" pick that says exactly what it moved.\n\nThe lesson: a rough answer everywhere plus a precise answer where it matters beats a precise answer nowhere because the budget ran out.\n\nIf you're sketching a trip over the holidays, it's free to use: {link}\n\n#BuildInPublic #TravelTech"
+    },
+    {
+      "id": "tt-dates-tour",
+      "channel": "tiktok",
+      "when": "2026-12-23T19:30:00-06:00",
+      "ad": "fare-by-day",
+      "text": "Check the days around your flight before you book ✈️ Every leg shows the fare for each day. Prices in the video are examples. Free to use, link in bio. #traveltok #budgettravel #travelhacks #travelplanning #cheapflights",
+      "script": [
+        "Use the rendered video dates-tour (marketing/queue/2026-12-21/video/dates-tour.mp4): a screen recording of the real app with example prices. Ad fare-by-day (story size) is the cover.",
+        "0-2s HOOK, text on screen: \"Your flight might be cheaper on Wednesday.\" Voice: \"Picked your trip dates yet? Check this first.\"",
+        "2-6s Screen: example multi-city trip loaded, Flexible by set to 3, tap \"Sniff out prices\". On-screen text: \"Example prices\". Voice: \"Put in the whole route and say how flexible you are.\"",
+        "6-12s Screen: scroll to a leg's \"Cheapest economy fare by day\" strip, the lowest day highlighted. Voice: \"Every leg shows the fare for each day around your date, and the cheapest one is highlighted.\"",
+        "12-15s TAKEAWAY card: \"Look a day either side before you book.\" Voice: \"RouteHound. Free to use, link in bio.\""
+      ]
+    },
+    {
+      "id": "reddit-sideproject-flex",
+      "channel": "reddit",
+      "when": "2026-12-22T19:30:00-06:00",
+      "where": "r/SideProject (makers sharing their projects; self-promotion of your own project is the point of the sub). I could not open the subreddit rules from this environment, so read the sidebar rules before posting and skip it if they have changed. Post once, as yourself, and reply to every comment. Last used 11-16, outside the 4-week window.",
+      "title": "I built a multi-city trip planner and the hardest part was flexible dates. Here's how it handles them without blowing the API budget",
+      "text": "I made RouteHound, a free planner that prices a whole multi-city trip (flights, trains, ferries and hotels) and explains each pick in plain words. This week I want to show one part of it: flexible dates.\n\n**The problem:** \"I can go a day or two either side\" sounds simple, but five legs × five possible days × several seat classes is hundreds of live price lookups, and every one of them costs money.\n\n**What I ended up with, in two rounds:**\n\n1. **Day-by-day strip (cheap).** Each leg shows the cheapest economy fare for each day around your date, from cached fare data. The lowest day is highlighted and it says how it compares with your date. Each day links out to book.\n2. **Live checks where it counts (Deep mode).** If you set \"Flexible by (± days)\" and pick Deep search, it runs real searches only on the most promising nearby dates, then builds a \"Cheapest with flexible dates\" pick that says which dates it moved.\n\nThere's an estimate of how many live checks a search will use before you run it, and results are cached at the edge so repeat searches are free.\n\nStack, if anyone's curious: static site + Pages Functions on Cloudflare, D1 for accounts and saved trips, no framework.\n\nWhat I'd love feedback on: is ± days the right control, or would you rather say \"any weekday in the first half of March\"?\n\nDisclosure: some booking links are affiliate links; they never change the order of results. Without API keys it shows clearly labeled sample prices. {link}"
+    },
+    {
+      "id": "group-move-a-day",
+      "channel": "group",
+      "when": "2026-12-26T19:30:00-06:00",
+      "where": "A budget-travel or family-travel Facebook group whose rules allow sharing free tools (e.g. a budget travel, backpacking or visiting-family-abroad group). Read the group rules and message the admin for permission first; skip it if self-promotion isn't allowed or the admin says no. Use a different group from the ones used 12-07 and 12-20.",
+      "text": "A small habit that's worth it for anyone booking a multi-stop trip: before you lock in dates, look at the fare a day or two either side on every leg, not just the first flight. On longer trips one leg is often the expensive one, and moving that single day can be enough.\n\nFull disclosure: I made a free tool called RouteHound that does this for you. Put in the whole route and run a search, and each leg shows the cheapest economy fare for each day around your date, with the lowest highlighted. If you set how flexible you are and choose Deep search, it also checks live prices on the most promising nearby dates and tells you in plain words what it changed.\n\nSome booking links may earn me a commission; that never changes what's shown, and the booking site's price is final. Happy to hear what would make it more useful for your trips: {link}"
+    }
+  ],
+  "videos": [
+    {
+      "id": "dates-tour",
+      "intro": "fare-by-day",
+      "path": "/",
+      "steps": [
+        {
+          "wait": 600
+        },
+        {
+          "click": "text=Load example trip"
+        },
+        {
+          "wait": 900
+        },
+        {
+          "scroll": "#flex"
+        },
+        {
+          "scrollBy": -300
+        },
+        {
+          "wait": 500
+        },
+        {
+          "fill": [
+            "#flex",
+            "3"
+          ]
+        },
+        {
+          "wait": 900
+        },
+        {
+          "click": "text=Sniff out prices"
+        },
+        {
+          "wait": 4500
+        },
+        {
+          "scroll": "h4:has-text('Cheapest economy fare by day')"
+        },
+        {
+          "scrollBy": -235
+        },
+        {
+          "wait": 2800
+        }
+      ]
+    }
+  ]
+}
