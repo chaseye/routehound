@@ -148,6 +148,60 @@
             "wait": 500
           }
         ]
+      },
+      {
+        "name": "value",
+        "path": "/",
+        "steps": [
+          {
+            "click": "text=Load example trip"
+          },
+          {
+            "wait": 400
+          },
+          {
+            "click": "text=Sniff out prices"
+          },
+          {
+            "wait": 4500
+          },
+          {
+            "scroll": "h3:has-text('Best value')"
+          },
+          {
+            "scrollBy": -175
+          },
+          {
+            "wait": 500
+          }
+        ]
+      },
+      {
+        "name": "stay-picks",
+        "path": "/",
+        "steps": [
+          {
+            "click": "text=Load example trip"
+          },
+          {
+            "wait": 400
+          },
+          {
+            "click": "text=Sniff out prices"
+          },
+          {
+            "wait": 4500
+          },
+          {
+            "scroll": "article.hotel:has(span.pill.ok)"
+          },
+          {
+            "scrollBy": -20
+          },
+          {
+            "wait": 500
+          }
+        ]
       }
     ]
   }
