@@ -1,0 +1,220 @@
+{
+  "week": "2027-01-04",
+  "theme": "Comfort where it counts: the seat mix that fits your 2027 trip budget",
+  "goal": "Searches run from this week's tracked links (sessions tagged utm_campaign 2027-01-04-comfort-where-it-counts-the-seat-mix-t that click \"Sniff out prices\"), compared by channel (utm_source) and post (utm_content), plus how many of those searches set a trip budget per person, the setting the \"Most comfort within budget\" pick needs.",
+  "why": "First full week of January is when people turn the trip list they wrote at New Year into actual bookings, and on a long-haul trip the first question after price is often how much of the flying can be in a better seat. Seat classes and comfort were last a lead angle on 11-23 (shared that week with ticket strategies); since then: 11-30 visas/deals/explore, 12-07 nearby airports, 12-14 price tracking, 12-21 flexible dates, 12-28 best value. How it works today, checked in code: every leg on the form has its own seat class (economy, premium economy, business, first; public/assets/app.js line 82, and the built-in example trip sets business on the two long flights and economy on the two short hops, app.js lines 25-30). In Deep search with \"Compare every seat class\" on (public/index.html lines 56-59), each leg is also priced in business, premium economy and economy alongside the class you chose (engine.js line 63; first is checked only on legs you set to first), and each leg card's table lists the fares by seat class with a Book link (app.js lines 248-262). With a trip budget set, the \"Most comfort within budget\" Smart pick tries seat-class combinations leg by leg (a train or ferry counts as a choice too), scores each by seat class weighted by the hours of each leg, and keeps the highest-scoring combination whose whole-trip total stays under the budget (engine.js lines 206-218); a one-ticket fare in a higher class replaces it if that gives the long flights a better seat within budget (engine.js lines 294-302). The pick lists what it changed per leg, e.g. \"Leg 2: economy instead of business\" (engine.js line 246). README.md line 12 describes it as seat classes side by side and the mix that fits your budget. So the posts can say it mixes seat classes per leg and weights long legs more, but not that it upgrades anything or finds deals. Posts say plainly that the comparison needs Deep search, that the comfort pick needs a budget, and that every price shown is an example. Reddit goes to r/IMadeThis (last used 11-30, outside the 4-week window; r/webdev 12-14, r/SideProject 12-21, r/alphaandbetausers 12-28). Results: none. There is no marketing/results.md or posted.json and no earlier growth PR has been merged, so there is no performance data to build on; this week's per-post UTM links keep building toward a comparison.",
+  "ads": [
+    {
+      "id": "comfort-counts",
+      "layout": "statement",
+      "theme": "dark",
+      "badge": "Free to use",
+      "headline": "Better seats **where the hours are**",
+      "sub": "Set a trip budget and Deep search tries seat classes leg by leg, counting long flights for more.",
+      "cta": "Find your seat mix",
+      "formats": [
+        "portrait",
+        "landscape",
+        "square"
+      ]
+    },
+    {
+      "id": "cabins-side",
+      "layout": "phone",
+      "screen": "cabins",
+      "theme": "light",
+      "headline": "Every seat class, **side by side**",
+      "sub": "Deep search prices economy, premium economy and business on each leg. Prices shown are examples.",
+      "cta": "Compare seats",
+      "formats": [
+        "portrait",
+        "square"
+      ],
+      "focus": "20%"
+    },
+    {
+      "id": "comfort-pick",
+      "layout": "phone",
+      "screen": "comfort",
+      "theme": "dark",
+      "headline": "The most comfort **your budget fits**",
+      "sub": "Set a trip budget and one pick finds the comfiest seats that keep the whole trip under it. Example prices.",
+      "cta": "Set your budget",
+      "formats": [
+        "square",
+        "portrait",
+        "story"
+      ],
+      "focus": "38%"
+    },
+    {
+      "id": "trip-2027",
+      "layout": "list",
+      "screen": "comfort",
+      "theme": "dark",
+      "headline": "Booking **this year's big trip?**",
+      "bullets": [
+        "A seat class for every leg",
+        "Seat classes side by side",
+        "The comfort that fits your budget"
+      ],
+      "cta": "Plan your trip",
+      "formats": [
+        "portrait"
+      ],
+      "focus": "38%"
+    }
+  ],
+  "posts": [
+    {
+      "id": "fb-comfort-counts",
+      "channel": "facebook",
+      "when": "2027-01-04T18:30:00-06:00",
+      "ad": "comfort-counts",
+      "text": "Planning a long-haul trip for 2027 and wondering if any of it can be in a better seat?\n\nA way to think about it: comfort matters most on the long flights. A 13-hour overnight flight in a seat that reclines properly is a different trip from a 2-hour hop, where economy is usually fine.\n\nThat's how RouteHound's \"Most comfort within budget\" pick works. Set a trip budget per person, and it tries seat classes leg by leg (economy, premium economy, business, and first on any leg you set to first), counts the long legs for more than the short ones, and shows the most comfortable mix that keeps the whole trip, stays included, under your budget. When it moves a leg to a different seat class, it says which one.\n\nTurn on Deep search and \"Compare every seat class\" to see it. Free to use, and the prices in the image are examples: {link}"
+    },
+    {
+      "id": "fb-comfort-howto",
+      "channel": "facebook",
+      "when": "2027-01-06T12:10:00-06:00",
+      "ad": "comfort-pick",
+      "format": "square",
+      "text": "How to see how much comfort fits your trip budget, in about a minute:\n\n1. Add every leg of the trip, with the seat class you'd like on each one.\n2. Enter a trip budget per person. Without one, the comfort pick doesn't appear.\n3. Choose Deep under Search depth and keep \"Compare every seat class\" ticked.\n4. Tap \"Sniff out prices\" and scroll to Smart picks.\n\nThe \"Most comfort within budget\" card shows the whole-trip total and how to book it, and when it moves a leg to a different seat class it says so, like \"Leg 2: economy instead of business\". Under \"Every leg, compared\" you can see the fares for each seat class yourself and book any of them. Some booking links may earn us a commission; it never changes which options we show.\n\nFree to use. Example prices in the image: {link}"
+    },
+    {
+      "id": "fb-cabins-side",
+      "channel": "facebook",
+      "when": "2027-01-09T18:00:00-06:00",
+      "ad": "cabins-side",
+      "text": "Weekend trip-planning tip: before you decide \"we'll just fly economy\" or \"let's splurge on business\", look at the seat classes side by side for each flight.\n\nThe gap between them isn't the same on every leg. Sometimes premium economy on the long flight is a small step up; sometimes business on a short hop costs far more than it's worth.\n\nIn RouteHound, Deep search with \"Compare every seat class\" puts economy, premium economy and business next to each other on every leg of a multi-city trip, with a Book link on each fare. Prices in the image are examples. Free to use: {link}"
+    },
+    {
+      "id": "ig-cabins-side",
+      "channel": "instagram",
+      "when": "2027-01-05T12:15:00-06:00",
+      "ad": "cabins-side",
+      "format": "square",
+      "text": "Economy, premium economy or business? Compare them leg by leg ✈️\n\nOn a multi-city trip the gap between seat classes isn't the same on every flight. RouteHound's Deep search puts the seat classes side by side for each leg, so you can see where a better seat is a small step up and where it isn't.\n\nThe prices in this image are examples. Free to use, link in bio.\n\n#travelplanning #longhaul #premiumeconomy #businessclass #multicitytrip #budgettravel"
+    },
+    {
+      "id": "ig-comfort-pick",
+      "channel": "instagram",
+      "when": "2027-01-07T19:00:00-06:00",
+      "ad": "comfort-pick",
+      "text": "Comfort where it counts 🛫\n\nSet a trip budget per person and RouteHound's \"Most comfort within budget\" pick tries seat classes leg by leg. Long flights count for more than short hops, so the better seats go where you'll spend the most hours, and the whole trip, stays included, stays under your budget. When it changes a leg, it says so.\n\nTurn on Deep search to compare every seat class. Prices shown are examples. Free to use, link in bio.\n\n#travelplanning #longhaul #businessclass #traveltips #multicitytrip #travel2027"
+    },
+    {
+      "id": "ig-trip-2027",
+      "channel": "instagram",
+      "when": "2027-01-10T18:00:00-06:00",
+      "ad": "trip-2027",
+      "text": "Booking a big trip this year? A quick checklist for the seats 📝\n\n1. Mark the long flights. That's where a better seat matters most.\n2. Set one budget for the whole trip, stays included.\n3. Compare economy, premium economy and business on each leg, not just the first one.\n4. Let a short hop stay economy if it frees up room for the long one.\n\nRouteHound does steps 3 and 4 for a whole multi-city route in Deep search. Free to use, prices shown are examples. Link in bio.\n\n#travel2027 #travelplanning #longhaul #budgettravel #multicitytrip #traveltips"
+    },
+    {
+      "id": "li-comfort-hours",
+      "channel": "linkedin",
+      "when": "2027-01-05T12:00:00-06:00",
+      "ad": "comfort-counts",
+      "text": "A product question I had to answer in code while building RouteHound: what does \"more comfortable\" mean for a whole trip?\n\nRouteHound is a free planner I'm building for multi-city trips. You add every leg once and it prices flights, trains, ferries and stays together, then explains each pick in plain language. One of those picks is \"Most comfort within budget\".\n\nMy first idea was simple: find the highest seat class you can afford for the whole trip. But that isn't how people think about comfort. Nobody cares much about the seat on a 90-minute hop. They care a lot about the seat on the 13-hour overnight flight.\n\nSo the pick now works leg by leg. It tries seat-class combinations across the trip, scores each one by seat class weighted by the hours of each leg, and keeps the highest-scoring combination whose total stays under your budget. When it changes a leg, it says which one and why, so you can disagree with it.\n\nThe lesson for me: the useful version of a feature is usually the one that matches how a person already reasons about the problem, not the one that is easiest to state. \"Highest class that fits\" was easy to state. \"Better seats where you'll spend the hours\" is what people actually wanted.\n\nIf you plan long trips: how do you decide where to spend on seats? {link}"
+    },
+    {
+      "id": "reddit-imadethis-comfort",
+      "channel": "reddit",
+      "when": "2027-01-05T19:30:00-06:00",
+      "where": "r/IMadeThis (makers sharing things they made; self-promotion of your own project is the point of the sub). I could not open the subreddit rules from this environment (the rules page request was blocked), so the owner must read the sidebar rules and any flair or link rules by hand before posting, and skip it if they have changed. Post once, as yourself, and reply to every comment. Last used 11-30, outside the 4-week window; r/webdev, r/SideProject and r/alphaandbetausers were used 12-14 to 12-28.",
+      "title": "I made a free multi-city trip planner that picks seat classes leg by leg to fit a budget. Does the way it weighs long flights make sense?",
+      "text": "Hi all. I made RouteHound, a free web app for trips with more than one stop. You add every leg once and it prices the whole trip (flights, trains or ferries where they run, and stays), then gives a few \"Smart picks\" with a plain-language reason for each.\n\nThis week I'd like feedback on one pick: **Most comfort within budget**.\n\n**How it works:**\n\n- Each leg has its own seat class on the form (economy, premium economy, business, first).\n- In Deep search with \"Compare every seat class\" on, each leg is also priced in economy, premium economy and business, and the fares show side by side under \"Every leg, compared\".\n- If you set a trip budget per person, the pick tries seat-class combinations leg by leg (a train counts as an option too). It scores each combination by seat class weighted by the hours of each leg, so a long flight in a better seat counts for more than a short hop, and keeps the highest-scoring one whose whole-trip total stays under the budget.\n- If one multi-city ticket in a higher class gives the long flights a better seat and still fits, it shows that instead.\n- When it changes a leg, it lists the change, e.g. \"Leg 2: economy instead of business\". With the example trip and its example budget, the pick is one multi-city ticket in business for every flight.\n\nWithout API keys it shows clearly labeled sample prices, so the numbers in any screenshot are examples.\n\n**What I'd love to hear:**\n\n1. Does weighting by hours match how you'd choose, or would you rather set \"business on anything over X hours\" yourself?\n2. Should a train always count as economy-level comfort, the way it does now?\n3. Anything confusing about the pick card?\n\nSome booking links are affiliate links and may earn me a commission; that never changes which options it shows. Link: {link}"
+    },
+    {
+      "id": "tt-cabins-tour",
+      "channel": "tiktok",
+      "when": "2027-01-06T19:30:00-06:00",
+      "ad": "comfort-pick",
+      "text": "Better seats where the hours are ✈️ Compare seat classes on every leg. Prices in the video are examples. Free to use, link in bio. #traveltok #longhaul #businessclass #travelhacks #travelplanning #multicitytrip",
+      "script": [
+        "Use the rendered video cabins-tour (marketing/queue/2027-01-04/video/cabins-tour.mp4): a screen recording of the real app with example prices. Ad comfort-pick (story size) is the cover.",
+        "0-2s HOOK, text on screen: \"Business on the 13-hour flight. Economy on the 2-hour hop.\" Voice: \"Put your seat money where the hours are.\"",
+        "2-6s Screen: tap \"Load example trip\" (Chicago, Seoul, Guangzhou, Hong Kong, Chicago), show each leg's seat class and the trip budget per person (example). On-screen text: \"Example prices\".",
+        "6-10s Screen: choose Deep, keep \"Compare every seat class\" ticked, tap \"Sniff out prices\", scroll to \"Every leg, compared\" and pause on a leg's table with economy, premium economy and business side by side. Voice: \"Every leg, every seat class, side by side.\"",
+        "10-13s Screen: scroll to Smart picks and hold on \"Most comfort within budget\", pointing at the trip total and the seat class it picked. Voice: \"Set a budget and it picks the most comfortable mix that fits the whole trip.\"",
+        "13-15s TAKEAWAY card: \"Comfort where it counts.\" Voice: \"RouteHound. Free to use, link in bio.\""
+      ]
+    },
+    {
+      "id": "group-seat-mix",
+      "channel": "group",
+      "when": "2027-01-08T19:30:00-06:00",
+      "where": "A budget-travel Facebook group we haven't posted in before, ideally one for long-haul, round-the-world or visiting-family-abroad trips. Read the group rules and message the admin for permission first; skip it if self-promotion isn't allowed or the admin says no. Use a different group from the ones used in earlier weeks (11-09 to 01-02).",
+      "text": "Hi all. I asked the admin before posting this, since I made the tool I mention at the end.\n\nA habit that's helped me on long multi-stop trips: decide on seats leg by leg, not for the whole trip at once. Write down how many hours each flight is, then compare economy and premium economy (or business) on the longest one or two. A short hop is rarely worth upgrading, and keeping it in economy can leave room in the budget for a better seat on the overnight flight. Do the sums with the whole trip in front of you, stays included, so one nice seat doesn't quietly push the trip over budget.\n\nIf you want to skip the spreadsheet: I built RouteHound, a free planner for multi-city trips. In Deep search it puts the seat classes side by side for every leg, and if you set a budget its \"Most comfort within budget\" pick tries the mix leg by leg, counting the long flights for more, and says so when it changes a leg. Prices in the free demo are labeled examples, and some booking links may earn me a commission. Happy to answer questions here, and no worries if this isn't the right place for it. {link}"
+    }
+  ],
+  "videos": [
+    {
+      "id": "cabins-tour",
+      "intro": "comfort-pick",
+      "path": "/",
+      "steps": [
+        {
+          "wait": 600
+        },
+        {
+          "click": "text=Load example trip"
+        },
+        {
+          "wait": 900
+        },
+        {
+          "click": "label[for=mode-deep]"
+        },
+        {
+          "wait": 500
+        },
+        {
+          "scroll": "#deep-opts"
+        },
+        {
+          "scrollBy": -320
+        },
+        {
+          "wait": 1100
+        },
+        {
+          "click": "text=Sniff out prices"
+        },
+        {
+          "wait": 1800
+        },
+        {
+          "scroll": "[data-pl=leg] .tbl tbody td:nth-child(3)"
+        },
+        {
+          "scrollBy": -215
+        },
+        {
+          "wait": 1700
+        },
+        {
+          "scroll": "[data-pl=leg] .tbl tbody td.num"
+        },
+        {
+          "scrollBy": -215
+        },
+        {
+          "wait": 1700
+        },
+        {
+          "click": "article.pick:has(h3:has-text('Most comfort')) summary"
+        },
+        {
+          "scroll": "article.pick:has(h3:has-text('Most comfort'))"
+        },
+        {
+          "scrollBy": -200
+        },
+        {
+          "wait": 2800
+        }
+      ]
+    }
+  ]
+}

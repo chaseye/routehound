@@ -148,6 +148,83 @@
             "wait": 500
           }
         ]
+      },
+      {
+        "name": "cabins",
+        "path": "/",
+        "steps": [
+          {
+            "click": "text=Load example trip"
+          },
+          {
+            "wait": 400
+          },
+          {
+            "click": "label[for=mode-deep]"
+          },
+          {
+            "wait": 300
+          },
+          {
+            "click": "text=Sniff out prices"
+          },
+          {
+            "wait": 4500
+          },
+          {
+            "scroll": "[data-pl=leg] .tbl tbody td.num"
+          },
+          {
+            "scroll": "[data-pl=leg] .tbl tbody td:nth-child(3)"
+          },
+          {
+            "scrollBy": -215
+          },
+          {
+            "wait": 500
+          }
+        ],
+        "width": 600,
+        "height": 1300
+      },
+      {
+        "name": "comfort",
+        "path": "/",
+        "steps": [
+          {
+            "click": "text=Load example trip"
+          },
+          {
+            "wait": 400
+          },
+          {
+            "click": "label[for=mode-deep]"
+          },
+          {
+            "wait": 300
+          },
+          {
+            "click": "text=Sniff out prices"
+          },
+          {
+            "wait": 4500
+          },
+          {
+            "click": "article.pick:has(h3:has-text('Most comfort')) summary"
+          },
+          {
+            "wait": 300
+          },
+          {
+            "scroll": "article.pick:has(h3:has-text('Most comfort'))"
+          },
+          {
+            "scrollBy": -200
+          },
+          {
+            "wait": 500
+          }
+        ]
       }
     ]
   }
